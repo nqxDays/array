@@ -28,5 +28,5 @@ int main() {
         cout << C[i] << " ";
     }
 
-    return 0;
 }
+
